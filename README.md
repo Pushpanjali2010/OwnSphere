@@ -12,15 +12,28 @@ account, sign in, view a feed, and interact with posts.
 -   Create posts with text, an image, or both
 -   Like and unlike posts
 -   Add comments to posts
+-   Delete your own posts
+-   Emoji picker to insert emojis directly into post content
+-   Light and dark theme toggle
 -   Responsive, mobile-first interface
 
 ## Tech Stack
 
-**Frontend** - React - Vite - React Router - Axios - CSS
+**Frontend**
+- React.js
+- Vite
+- React Router
+- Axios
+- CSS
+- emoji-picker-react
 
-**Backend** - Node.js - Express.js - MongoDB with Mongoose - JWT and
-bcryptjs - Multer and Cloudinary for image uploads - Resend for OTP
-emails
+**Backend**
+- Node.js
+- Express.js
+- MongoDB with Mongoose
+- JWT and bcryptjs
+- Multer and Cloudinary for image uploads
+- Resend for OTP emails
 
 ## Project Structure
 
@@ -121,6 +134,14 @@ npm run dev
 The frontend development server runs on Vite's local URL (usually
 `http://localhost:5173`), and the backend runs on port `5000`.
 
+## Deployment
+
+- **Frontend:** https://ownsphere.onrender.com
+- **Backend API:** https://ownsphere-backend.onrender.com/api
+- **Database:** MongoDB Atlas
+
+The frontend and backend are deployed as separate services.
+
 ## API Overview
 
 Base URL: `http://localhost:5000/api`
@@ -165,7 +186,6 @@ defined in `backend/package.json`.
 
 ## Current Status
 
-The core backend APIs and frontend authentication/feed integration have
-been developed and tested during the project. Deployment and final
-end-to-end verification should be completed before treating the
-application as production-ready.
+OwnSphere's core features have been implemented, and the frontend and
+backend are deployed separately on Render. The application continues
+to be tested and refined.
