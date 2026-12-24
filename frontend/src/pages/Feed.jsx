@@ -580,22 +580,22 @@ function App() {
                   <Smile size={18} />
                   <span>{selectedFeeling || "Feeling"}</span>
                 </button>
+                {showFeelingPicker && (
+                  <div className="feeling-picker">
+                    <EmojiPicker
+                      onEmojiClick={(emojiData) => {
+                        setSelectedFeeling(emojiData.emoji);
+                        setShowFeelingPicker(false);
+                      }}
+                      width="100%"
+                      height={350}
+                      searchDisabled={false}
+                      skinTonesDisabled
+                      theme={theme === "dark" ? "dark" : "light"}
+                    />
+                  </div>
+                )}
               </div>
-
-              {showFeelingPicker && (
-                <div className="feeling-picker">
-                  <EmojiPicker
-                    onEmojiClick={(emojiData) => {
-                      setSelectedFeeling(emojiData.emoji);
-                      setShowFeelingPicker(false);
-                    }}
-                    width="100%"
-                    height={350}
-                    searchDisabled={false}
-                    skinTonesDisabled
-                  />
-                </div>
-              )}
 
               <button
                 className="post-submit-btn"
