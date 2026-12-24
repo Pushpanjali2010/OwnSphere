@@ -584,11 +584,11 @@ function App() {
                   <div className="feeling-picker">
                     <EmojiPicker
                       onEmojiClick={(emojiData) => {
-                        setSelectedFeeling(emojiData.emoji);
+                        setNewPost((current) => current + emojiData.emoji);
                         setShowFeelingPicker(false);
                       }}
                       width="100%"
-                      height={350}
+                      height={300}
                       searchDisabled={false}
                       skinTonesDisabled
                       theme={theme === "dark" ? "dark" : "light"}

@@ -414,6 +414,7 @@
   border-top: 1px solid var(--border);
   padding-top: 14px;
   margin-top: 12px;
+  position: relative;
 }
 
 .post-tools {
@@ -927,6 +928,16 @@
     width: 34px;
     height: 34px;
   }
+
+    .feeling-picker {
+    left: 0;
+    bottom: calc(100% + 10px);
+    width: min(320px, calc(100vw - 50px));
+  }
+
+  .feeling-picker .EmojiPickerReact {
+    height: 280px !important;
+  }
 }
 
 /* ACCESSIBILITY */
@@ -1207,13 +1218,19 @@
 .feeling-picker {
   position: absolute;
   left: 0;
-  bottom: calc(100% + 14px);
+  bottom: calc(100% + 12px);
   width: 320px;
   max-width: calc(100vw - 40px);
+  height: 300px;
   z-index: 100;
   border-radius: 14px;
   overflow: hidden;
   box-shadow: var(--shadow-lg);
+}
+
+.feeling-picker .EmojiPickerReact {
+  width: 100% !important;
+  height: 300px !important;
 }
 
 /* Keep theme toggle visible on mobile */
