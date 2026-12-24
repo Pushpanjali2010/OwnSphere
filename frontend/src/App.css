@@ -1211,7 +1211,31 @@
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 22px;
-    padding: 16px 12px;
+    padding: 12px 10px;
     box-shadow: var(--shadow-sm);
+    box-sizing: border-box;
+  }
+
+  .sidebar-heading {
+    margin-top: 6px;
+    margin-bottom: 9px;
+  }
+
+  .sidebar-link {
+    padding: 10px 12px;
+    margin-bottom: 3px;
+  }
+
+  .sidebar-divider {
+    margin: 12px 0;
+  }
+
+  .sidebar-promo {
+    padding: 10px;
+    margin-bottom: 6px;
+  }
+
+  .sidebar-promo p {
+    margin-bottom: 8px;
   }
 }
