@@ -383,6 +383,7 @@
   border-radius: 17px;
   box-shadow: var(--shadow-sm);
   margin-bottom: 26px;
+  position: relative;
 }
 
 .create-post-top {
@@ -929,10 +930,11 @@
     height: 34px;
   }
 
-    .feeling-picker {
+  .feeling-picker {
     left: 0;
-    bottom: calc(100% + 10px);
-    width: min(320px, calc(100vw - 50px));
+    width: 100%;
+    max-width: 100%;
+    top: calc(100% + 8px);
   }
 
   .feeling-picker .EmojiPickerReact {
@@ -1217,9 +1219,9 @@
 
 .feeling-picker {
   position: absolute;
+  top: calc(100% + 10px);
   left: 0;
-  bottom: calc(100% + 12px);
-  width: 320px;
+  width: 350px;
   max-width: calc(100vw - 40px);
   height: 300px;
   z-index: 100;
