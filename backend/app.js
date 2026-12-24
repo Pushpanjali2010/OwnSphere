@@ -4,10 +4,12 @@ const cors = require("cors");
 
 const app = express();
 
-app.use(cors({
-    origin: "http://localhost:5173",
-    credentials: true
-}));
+app.use(
+  cors({
+    origin: ["http://localhost:5173", process.env.FRONTEND_URL],
+    credentials: true,
+  }),
+);
 
 // Middlewares
 app.use(express.json());
@@ -22,7 +24,7 @@ app.use("/api/auth", authRoutes);
 
 // Test route
 app.get("/", (req, res) => {
-    res.send("Welcome to OwnSphere API!");
+  res.send("Welcome to OwnSphere API!");
 });
 
 //Post Route
