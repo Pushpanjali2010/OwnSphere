@@ -221,7 +221,7 @@
   height: calc(100vh - 125px);
   display: flex;
   flex-direction: column;
-  overflow-y: auto;
+  overflow: hidden;
 }
 
 .sidebar-heading {
@@ -279,22 +279,22 @@
 }
 
 .sidebar-promo {
-  padding: 17px;
+  padding: 12px;
   border-radius: 16px;
   background: linear-gradient(145deg, #eeeaff, #f7f3ff);
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 .promo-icon {
-  width: 34px;
-  height: 34px;
+  width: 30px;
+  height: 30px;
   background: white;
   color: var(--primary);
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 10px;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .sidebar-promo h4 {

@@ -13,9 +13,7 @@ import {
   Plus,
   Image,
   Smile,
-  MoreHorizontal,
   Send,
-  Users,
   Settings,
   LogOut,
   Menu,
@@ -473,11 +471,6 @@ function App() {
 
           <div className="sidebar-section">
             <p className="sidebar-heading">PERSONAL</p>
-
-            <button className="sidebar-link">
-              <Users size={20} />
-              <span>Communities</span>
-            </button>
 
             <button className="sidebar-link">
               <Settings size={20} />
