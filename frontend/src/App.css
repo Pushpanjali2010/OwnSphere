@@ -731,7 +731,6 @@
 /* TABLETS */
 
 @media (max-width: 768px) {
-
   .navbar {
     height: 65px;
     padding: 0 20px;
@@ -776,13 +775,15 @@
     position: fixed;
     top: 65px;
     left: 0;
+    bottom: 68px;
     width: 250px;
-    height: calc(100vh - 65px);
+    height: auto;
     background: white;
     padding: 20px;
     z-index: 99;
     box-shadow: var(--shadow-lg);
     overflow-y: auto;
+    overscroll-behavior: contain;
   }
 
   .sidebar.sidebar-open {
@@ -837,13 +838,11 @@
     margin-top: -20px;
     box-shadow: 0 5px 14px rgba(102, 84, 232, 0.3);
   }
-
 }
 
 /* MOBILE PHONES */
 
 @media (max-width: 480px) {
-
   .navbar {
     padding: 0 16px;
   }
@@ -927,13 +926,11 @@
     width: 34px;
     height: 34px;
   }
-
 }
 
 /* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
-
   *,
   *::before,
   *::after {
@@ -941,7 +938,6 @@
     transition: none !important;
     animation: none !important;
   }
-
 }
 
 /* Comments Section */
@@ -1208,5 +1204,14 @@
 @media (max-width: 768px) {
   .nav-actions > .theme-toggle {
     display: flex;
+  }
+}
+@media (min-width: 769px) {
+  .sidebar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 16px 12px;
+    box-shadow: var(--shadow-sm);
   }
 }
