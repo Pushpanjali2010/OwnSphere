@@ -24,7 +24,7 @@ import {
   Moon,
   Sun,
 } from "lucide-react";
-
+import EmojiPicker from "emoji-picker-react";
 import "../App.css";
 
 const navigation = [
@@ -84,6 +84,8 @@ function App() {
   const [loadingMore, setLoadingMore] = useState(false);
   const [selectedImage, setSelectedImage] = useState(null);
   const [imagePreview, setImagePreview] = useState("");
+  const [selectedFeeling, setSelectedFeeling] = useState("");
+  const [showFeelingPicker, setShowFeelingPicker] = useState(false);
 
   const fileInputRef = useRef(null);
   const POSTS_PER_PAGE = 10;
@@ -571,11 +573,29 @@ function App() {
                   <span>Photo</span>
                 </button>
 
-                <button type="button">
+                <button
+                  type="button"
+                  onClick={() => setShowFeelingPicker((prev) => !prev)}
+                >
                   <Smile size={18} />
-                  <span>Feeling</span>
+                  <span>{selectedFeeling || "Feeling"}</span>
                 </button>
               </div>
+
+              {showFeelingPicker && (
+                <div className="feeling-picker">
+                  <EmojiPicker
+                    onEmojiClick={(emojiData) => {
+                      setSelectedFeeling(emojiData.emoji);
+                      setShowFeelingPicker(false);
+                    }}
+                    width="100%"
+                    height={350}
+                    searchDisabled={false}
+                    skinTonesDisabled
+                  />
+                </div>
+              )}
 
               <button
                 className="post-submit-btn"
