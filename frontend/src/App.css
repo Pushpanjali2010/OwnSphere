@@ -221,6 +221,7 @@
   height: calc(100vh - 125px);
   display: flex;
   flex-direction: column;
+  overflow-y: auto;
 }
 
 .sidebar-heading {
@@ -274,6 +275,7 @@
 
 .sidebar-bottom {
   margin-top: auto;
+  flex-shrink: 0;
 }
 
 .sidebar-promo {
