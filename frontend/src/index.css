@@ -1,0 +1,166 @@
+/* ========================================
+   OWNSPHERE — GLOBAL DESIGN SYSTEM
+======================================== */
+
+/* 1. Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* 2. CSS Variables */
+:root {
+  /* Brand Colors */
+  --primary: #6654e8;
+  --primary-dark: #5140cb;
+  --primary-light: #eeeaff;
+
+  /* Background Colors */
+  --background: #f8f9fc;
+  --surface: #ffffff;
+  --surface-hover: #f3f4f8;
+
+  /* Text Colors */
+  --text-primary: #202033;
+  --text-secondary: #77778b;
+  --text-muted: #a2a2b2;
+
+  /* Border Colors */
+  --border: #e9e9f0;
+
+  /* Status Colors */
+  --success: #22a06b;
+  --danger: #e5484d;
+  --warning: #e5a000;
+
+  /* Typography */
+  --font-primary: 'DM Sans', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(30, 30, 60, 0.04);
+  --shadow-md: 0 4px 16px rgba(30, 30, 60, 0.06);
+  --shadow-lg: 0 8px 30px rgba(30, 30, 60, 0.08);
+
+  /* Transitions */
+  --transition: all 0.25s ease;
+}
+
+/* 3. Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--background);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-width: 320px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input,
+textarea {
+  outline: none;
+}
+
+/* 5. Images */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* 6. Lists */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 7. Selection */
+::selection {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+/* 8. Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d5d3e3;
+  border-radius: var(--radius-full);
+}
+
+/* 9. Utility Classes */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* 10. Responsive Foundations */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+}
